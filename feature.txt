@@ -1,3 +1,4 @@
 Feature =: user profile
-Add profile name field
-Add profile emails
+Add profile name field: Ivan
+Add profile emails: ivanivanov@gmail.com
+Add profile phone: +35988776655
