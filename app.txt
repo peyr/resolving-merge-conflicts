@@ -1,1 +1,1 @@
-Adding some test in app.txt
+Application version 2.0 from conflict-branch
